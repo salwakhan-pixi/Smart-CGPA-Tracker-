@@ -1,4 +1,3 @@
-// salwa
 #include <stdio.h>
 #include <string.h>
 #include <ctype.h>
@@ -23,6 +22,8 @@ typedef struct{
 Semester semesters[MAX_SEMESTERS];
 int semesterCount = 0;
 int degreeCredits = 0;
+
+// salwa
 void readLine(const char *prompt, char *buffer, int size){
     printf("%s", prompt);
     if (fgets(buffer, size, stdin) == NULL){
@@ -418,7 +419,6 @@ void editSemester(void) {
         printf("Edit cancelled. Nothing was changed.\n");
     }
 }
-
 
 // marium
 
